@@ -1,0 +1,135 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f6fa;
+    color: #333;
+}
+
+header {
+    background: #145da0;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background: #063970;
+    text-align: center;
+    padding: 15px 5px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 13px;
+}
+
+.hero {
+    background: #d9eaf7;
+    text-align: center;
+    padding: 60px 15px;
+}
+
+.hero h2 {
+    color: #145da0;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #145da0;
+    color: white;
+    padding: 12px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+section {
+    padding: 30px 15px;
+    text-align: center;
+}
+
+section h2 {
+    color: #145da0;
+    margin-bottom: 25px;
+}
+
+.places {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 25px 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.card h3 {
+    color: #145da0;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin: 10px 0;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background: #145da0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.ticket {
+    background: white;
+    padding: 25px;
+    border: 2px dashed #145da0;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.ticket p {
+    margin: 12px 0;
+}
+
+footer {
+    background: #063970;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
